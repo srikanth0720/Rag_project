@@ -1,4 +1,4 @@
-# DocuMind — Document Retrieval System
+# Enterprise AI Engine — Document Retrieval System
 
 A beginner-friendly document retrieval project. The first milestone supports PDF upload, text extraction, chunking, local embeddings, FAISS similarity search, and returning relevant passages with source filenames.
 
@@ -16,7 +16,7 @@ This version retrieves relevant passages. It does **not yet generate a natural-l
 
 Users must register and log in before they can upload or search. Each user only sees their own documents.
 
-- **Users, uploaded PDF files, text chunks and embeddings** are stored in a SQL database (`documind.db`, SQLite, created automatically on first start).
+- **Users, uploaded PDF files, text chunks and embeddings** are stored in a SQL database (`Enterprise AI Engine .db`, SQLite, created automatically on first start).
 - Passwords are stored as salted PBKDF2 hashes, never as plain text.
 - Login uses a signed token (JWT) that the browser sends with every request.
 - Pages: `login.html`, `register.html`. The workspace (`index.html`) redirects to login when you are not signed in.
@@ -53,7 +53,7 @@ Open `http://127.0.0.1:5500` in your browser.
 ## Important notes
 
 - Documents and vectors are saved in the database and survive restarts. The FAISS index is rebuilt from the database per user when needed.
-- To reset everything during development, stop the backend and delete `backend/documind.db`.
+- To reset everything during development, stop the backend and delete `backend/Enterprise AI Engine .db`.
 - This is a local development milestone, not a production deployment.
 - Before deployment, configure CORS for the real frontend URL, a hosted database (SQLite files are wiped on many free hosts), rate limiting on login, and an LLM provider if generated answers are required.
 - Never commit `.env` or API keys.
