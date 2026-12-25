@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in — Enterprise AI engine</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html"
+        
+      >
+      <nav><a href="about.html">About</a></nav>
+      
+    </header>
+
+    <main class="auth-shell">
+      <section class="intro">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Log in to your<br /><span> document space.</span></h1>
+        <p class="subtext">
+          Your uploaded documents are saved to your account.
+        </p>
+      </section>
+      <section class="panel">
+        <form id="authForm" class="auth-form" novalidate>
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email" required />
+          <label for="password">Password</label>
+          <input
+            id="password"
+            type="password"
+            autocomplete="current-password"
+            required
+          />
+          <button class="button primary full" type="submit">Log in</button>
+          <p id="authMessage" class="message error" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">
+          New here? <a href="register.html">Create an account</a>
+        </p>
+      </section>
+      <footer>
+        <p>
+          Built by a team that ❤️ solving problems. &copy; 2026 Enterprise AI
+          Engine Using RAG.
+        </p>
+      </footer>
+    </main>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

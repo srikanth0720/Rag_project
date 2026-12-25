@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enterprise AI engine — Ask your documents</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <nav>
+        <a class="active" href="#workspace">Workspace</a
+        ><a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="shell" id="workspace">
+      <section class="intro">
+        <p class="eyebrow">YOUR DOCUMENT KNOWLEDGE SPACE</p>
+        <h1>Answers are already<br /><span>inside your documents.</span></h1>
+        <p class="subtext">
+          Upload a PDF, ask a question, and find the passages that matter.
+        </p>
+      </section>
+
+      <section class="workspace">
+        <aside class="panel upload-panel">
+          <div class="section-heading">
+            <div>
+              <h2>Add documents</h2>
+            </div>
+          </div>
+          <label class="dropzone" for="pdfFile">
+            <span class="upload-icon">📄</span>
+            <strong>Choose a PDF file</strong>
+            <span>Click to browse · PDF only</span>
+          </label>
+          <input
+            id="pdfFile"
+            type="file"
+            accept="application/pdf,.pdf"
+            hidden
+          />
+          <button id="uploadButton" class="button primary full">
+            Upload document
+          </button>
+          <p id="uploadMessage" class="message" aria-live="polite"></p>
+          <div class="divider"></div>
+          <div class="section-heading small">
+            <h3>Your library</h3>
+          </div>
+          <ul id="documentList" class="document-list">
+            <li class="empty">No documents uploaded yet.</li>
+          </ul>
+        </aside>
+
+        <section class="panel chat-panel">
+          <div class="section-heading">
+            <div>
+              <h2>Ask your documents</h2>
+            </div>
+          </div>
+          <div id="conversation" class="conversation">
+            <div class="welcome">
+              <h3>What would you like to know?</h3>
+              <p>
+                Start by uploading a PDF. Then ask a question about its content.
+              </p>
+              <div class="suggestions">
+                <button class="suggestion">Summarize the main topic</button
+                ><button class="suggestion">What are the key points?</button>
+              </div>
+            </div>
+          </div>
+          <form id="questionForm" class="ask-form">
+            <input
+              id="questionInput"
+              type="text"
+              placeholder="Ask something about your PDF..."
+              autocomplete="off"
+            />
+            <button class="button primary" type="submit">Ask</button>
+          </form>
+          <p class="hint">
+            Answers are based on retrieved text from your uploaded PDFs.
+          </p>
+        </section>
+      </section>
+      <footer>
+        <p>
+          Built by a team that ❤️ solving problems. &copy; 2026 Enterprise AI
+          Engine Using RAG.
+        </p>
+      </footer>
+    </main>
+    <script src="js/app.js"></script>
+  </body>
+</html>

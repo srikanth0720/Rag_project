@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create account — Enterprise AI engine</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html"
+        
+      >
+      <nav><a href="about.html">About</a></nav>
+      
+    </header>
+
+    <main class="auth-shell">
+      <section class="intro">
+        <p class="eyebrow">GET STARTED</p>
+        <h1>Create your<br /><span>Enterprise AI engine account.</span></h1>
+        <p class="subtext">Sign up to keep your documents private and saved.</p>
+      </section>
+
+      <section class="panel">
+        <form id="authForm" class="auth-form" data-mode="register" novalidate>
+          <label for="name">Full name</label>
+          <input id="name" type="text" autocomplete="name" required />
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email" required />
+          <label for="password">Password (at least 8 characters)</label>
+          <input
+            id="password"
+            type="password"
+            autocomplete="new-password"
+            minlength="8"
+            required
+          />
+          <label for="confirm">Confirm password</label>
+          <input
+            id="confirm"
+            type="password"
+            autocomplete="new-password"
+            required
+          />
+          <button class="button primary full" type="submit">
+            Create account
+          </button>
+          <p id="authMessage" class="message error" aria-live="polite"></p>
+        </form>
+        <p class="auth-switch">
+          Already registered? <a href="login.html">Log in</a>
+        </p>
+      </section>
+      <footer>
+        <p>
+          Built by a team that ❤️ solving problems. &copy; 2026 Enterprise AI
+          Engine Using RAG.
+        </p>
+      </footer>
+    </main>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
