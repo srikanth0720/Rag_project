@@ -1,0 +1,44 @@
+name: Build AppSail Backend
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install backend dependencies
+        run: |
+          python -m pip install --upgrade pip
+          mkdir -p appsail-package
+          python -m pip install --target ./appsail-package -r backend/requirements.txt
+
+      - name: Copy backend source code
+        run: |
+          cp -r backend/. appsail-package/
+          find appsail-package -type d -name "__pycache__" -prune -exec rm -rf {} +
+          find appsail-package -name "*.pyc" -delete
+          rm -f appsail-package/.env
+          rm -f appsail-package/*.db
+          rm -f appsail-package/*.sqlite3
+
+      - name: Create deployment ZIP
+        run: |
+          cd appsail-package
+          zip -qr ../enterprise-ai-engine-backend.zip .
+
+      - name: Upload deployment package
+        uses: actions/upload-artifact@v4
+        with:
+          name: enterprise-ai-engine-backend
+          path: enterprise-ai-engine-backend.zip
+          retention-days: 7
