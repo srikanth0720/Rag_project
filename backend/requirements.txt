@@ -9,3 +9,4 @@ sqlalchemy==2.0.40
 PyJWT==2.10.1
 python-dotenv==1.1.0
 groq>=0.30.0
+psycopg2-binary==2.9.10
