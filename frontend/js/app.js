@@ -1,4 +1,4 @@
-const API_URL = "https://enterprise-ai-engine-63pm.onrender.com";
+const API_URL = "https://enterprise-ai-engine-63pm.onrender.com/api";
 const TOKEN_KEY = "documind_token";
 
 // Not logged in? Send the visitor to the login page.
